@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SHOP>
+  <SHOPITEM>
+      <NAME>Cleaning N kit - 10 ks/l + aplikační lahev</NAME>
+      <SHORT_DESCRIPTION>Profesionální čisticí prostředek bez parfemace pro úklidové firmy – odmašťuje a odstraňuje zápach v jednom kroku.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění a odstranění pachů na frekventovaných místech jako jsou letiště, kanceláře, nádraží, nákupní centra, veletrhy, školy, učebny a knihovny. Bez parfemace.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Účinně odmašťuje, odstraňuje špínu, organické nečistoty a zápach v jediném kroku, aniž by zanechával stopy. Lze jej použít na všechny omyvatelné povrchy včetně skel, plastů a keramiky. Výborně se hodí i k likvidaci znečištění bio odpadem nebo exkrementy.&lt;/p&gt;&lt;p&gt;Obsah balení: 10 sáčků + 1l aplikátor Čistící prostředek odstraňující mastnotu a organický zápach, bez parfemace, pH NEUTRÁLNÍ Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A21001.png</IMAGE>
+    </IMAGES>
+      <CODE>A21001</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>1030.00</PRICE>
+      <PRICE_VAT>1246.30</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Cleaning N - 30 ks/l</NAME>
+      <SHORT_DESCRIPTION>Profesionální čisticí prostředek bez parfemace pro úklidové firmy – odmašťuje a odstraňuje zápach v jednom kroku.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění a odstranění pachů na frekventovaných místech jako jsou letiště, kanceláře, nádraží, nákupní centra, veletrhy, školy, učebny a knihovny. Bez parfemace.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Účinně odmašťuje, odstraňuje špínu, organické nečistoty a zápach v jediném kroku, aniž by zanechával stopy. Lze jej použít na všechny omyvatelné povrchy včetně skel, plastů a keramiky. Výborně se hodí i k likvidaci znečištění bio odpadem nebo exkrementy.&lt;/p&gt;&lt;p&gt;Obsah balení: 30 sáčků Čistící prostředek odstraňující mastnotu a organický zápach, bez parfemace, pH NEUTRÁLNÍ Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A21002.png</IMAGE>
+    </IMAGES>
+      <CODE>A21002</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>2940.00</PRICE>
+      <PRICE_VAT>3557.40</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Cleaning N - 100 ks/l</NAME>
+      <SHORT_DESCRIPTION>Profesionální čisticí prostředek bez parfemace pro úklidové firmy – odmašťuje a odstraňuje zápach v jednom kroku.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění a odstranění pachů na frekventovaných místech jako jsou letiště, kanceláře, nádraží, nákupní centra, veletrhy, školy, učebny a knihovny. Bez parfemace.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Účinně odmašťuje, odstraňuje špínu, organické nečistoty a zápach v jediném kroku, aniž by zanechával stopy. Lze jej použít na všechny omyvatelné povrchy včetně skel, plastů a keramiky. Výborně se hodí i k likvidaci znečištění bio odpadem nebo exkrementy.&lt;/p&gt;&lt;p&gt;Obsah balení: 100 sáčků Čistící prostředek odstraňující mastnotu a organický zápach, bez parfemace, pH NEUTRÁLNÍ Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A21003.png</IMAGE>
+    </IMAGES>
+      <CODE>A21003</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>8700.00</PRICE>
+      <PRICE_VAT>10527.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Cleaning P kit - 10 ks/l + aplikační lahev</NAME>
+      <SHORT_DESCRIPTION>Profesionální čisticí prostředek s parfemací – odmašťuje, odstraňuje zápach a zanechává příjemnou svěží vůni.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění všech povrchů, tkanin, látek, hygienických zařízení a frekventovaných míst, kde je kromě eliminace zápachu potřeba zanechat i příjemnou svěží vůni. S parfemací.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Účinně odmašťuje, odstraňuje špínu, organické nečistoty a zápach v jediném kroku, aniž by zanechával stopy. Lze jej použít na všechny omyvatelné povrchy včetně skel, plastů a keramiky. Zanechává příjemnou svěží vůni.&lt;/p&gt;&lt;p&gt;Obsah balení: 10 sáčků + 1l aplikátor Čistící prostředek odstraňující mastnotu a organický zápach, s parfemací, pH NEUTRÁLNÍ Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A22001.png</IMAGE>
+    </IMAGES>
+      <CODE>A22001</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>1130.00</PRICE>
+      <PRICE_VAT>1367.30</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Cleaning P - 30 ks/l</NAME>
+      <SHORT_DESCRIPTION>Profesionální čisticí prostředek s parfemací – odmašťuje, odstraňuje zápach a zanechává příjemnou svěží vůni.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění všech povrchů, tkanin, látek, hygienických zařízení a frekventovaných míst, kde je kromě eliminace zápachu potřeba zanechat i příjemnou svěží vůni. S parfemací.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Účinně odmašťuje, odstraňuje špínu, organické nečistoty a zápach v jediném kroku, aniž by zanechával stopy. Lze jej použít na všechny omyvatelné povrchy včetně skel, plastů a keramiky. Zanechává příjemnou svěží vůni.&lt;/p&gt;&lt;p&gt;Obsah balení: 30 sáčků Čistící prostředek odstraňující mastnotu a organický zápach, s parfemací, pH NEUTRÁLNÍ Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A22002.png</IMAGE>
+    </IMAGES>
+      <CODE>A22002</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>3120.00</PRICE>
+      <PRICE_VAT>3775.20</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Cleaning P - 100 ks/l</NAME>
+      <SHORT_DESCRIPTION>Profesionální čisticí prostředek s parfemací – odmašťuje, odstraňuje zápach a zanechává příjemnou svěží vůni.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění všech povrchů, tkanin, látek, hygienických zařízení a frekventovaných míst, kde je kromě eliminace zápachu potřeba zanechat i příjemnou svěží vůni. S parfemací.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Účinně odmašťuje, odstraňuje špínu, organické nečistoty a zápach v jediném kroku, aniž by zanechával stopy. Lze jej použít na všechny omyvatelné povrchy včetně skel, plastů a keramiky. Zanechává příjemnou svěží vůni.&lt;/p&gt;&lt;p&gt;Obsah balení: 100 sáčků Čistící prostředek odstraňující mastnotu a organický zápach, s parfemací, pH NEUTRÁLNÍ Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A22003.png</IMAGE>
+    </IMAGES>
+      <CODE>A22003</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>9700.00</PRICE>
+      <PRICE_VAT>11737.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Ho.Re.Ca. kit - 10 ks/l + aplikační lahev</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro gastronomii na nerezové a vodou omyvatelné povrchy – odmašťuje a odstraňuje biofilm.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Pro každodenní použití v gastronomii a potravinářství k čištění pracovních ploch, ledniček, chladíren, pecí, talířů, nádobí a odpadních nádob v restauracích, barech, hotelích a potravinářském průmyslu. Bez parfemace.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Zaručuje maximální hygienu v potravinářském sektoru, čistí, odmašťuje a odstraňuje nepříjemné pachy. Odstraňuje mastnotu a biofilm z nerezových a vodou omyvatelných povrchů.&lt;/p&gt;&lt;p&gt;Obsah balení: 10 sáčků + 1l aplikátor. Čistící prostředek na veškeré nerezové a vodou omyvatelné povrchy, odstraňující mastnotu a biofilm. pH neutrální. Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A24001.png</IMAGE>
+    </IMAGES>
+      <CODE>A24001</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>1070.00</PRICE>
+      <PRICE_VAT>1294.70</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Ho.Re.Ca. - 30 ks/l</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro gastronomii na nerezové a vodou omyvatelné povrchy – odmašťuje a odstraňuje biofilm.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Pro každodenní použití v gastronomii a potravinářství k čištění pracovních ploch, ledniček, chladíren, pecí, talířů, nádobí a odpadních nádob v restauracích, barech, hotelích a potravinářském průmyslu. Bez parfemace.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Zaručuje maximální hygienu v potravinářském sektoru, čistí, odmašťuje a odstraňuje nepříjemné pachy. Odstraňuje mastnotu a biofilm z nerezových a vodou omyvatelných povrchů.&lt;/p&gt;&lt;p&gt;Obsah balení: 30 sáčků Čistící prostředek na veškeré nerezové a vodou omyvatelné povrchy, odstraňující mastnotu a biofilm. pH neutrální. Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A24002.png</IMAGE>
+    </IMAGES>
+      <CODE>A24002</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>2820.00</PRICE>
+      <PRICE_VAT>3412.20</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Ho.Re.Ca. - 100 ks/l</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro gastronomii na nerezové a vodou omyvatelné povrchy – odmašťuje a odstraňuje biofilm.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Pro každodenní použití v gastronomii a potravinářství k čištění pracovních ploch, ledniček, chladíren, pecí, talířů, nádobí a odpadních nádob v restauracích, barech, hotelích a potravinářském průmyslu. Bez parfemace.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Zaručuje maximální hygienu v potravinářském sektoru, čistí, odmašťuje a odstraňuje nepříjemné pachy. Odstraňuje mastnotu a biofilm z nerezových a vodou omyvatelných povrchů.&lt;/p&gt;&lt;p&gt;Obsah balení: 100 sáčků Čistící prostředek na veškeré nerezové a vodou omyvatelné povrchy, odstraňující mastnotu a biofilm. pH neutrální. Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A24003.png</IMAGE>
+    </IMAGES>
+      <CODE>A24003</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>8500.00</PRICE>
+      <PRICE_VAT>10285.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Waste rapid - 15 ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek na třídicí pásy a odpadní nádoby – eliminuje organický zápach, nečistoty a mastnotu.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Lze použít na čištění odpadních nádob či kontejnerů, ve kterých je nutné zcela eliminovat zápach. Vhodné na komunální i průmyslové sběrné nádoby. Často používaný v supermarketech, hotelech a ubytovnách.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Působí na jakýkoli druh organického odpadu a nečistot z průmyslových potravinářských výrob (maso, ryby, zelenina) v hotelech a restauračních zařízeních. Dosáhnete čistých a nezapáchajících odpadních nádob. Rozkládá biofilm.&lt;/p&gt;&lt;p&gt;Obsah balení: 15 sáčků. Čistící prostředek na třídící pásy a odpadní nádoby, odstraňující organický zápach, nečistoty a mastnotu. Použití roztoku: 1 sáček rozpustíme v 5 litrů vody a počkáme do jeho rozpuštění (5 minut).&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A26001.png</IMAGE>
+    </IMAGES>
+      <CODE>A26001</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>3555.00</PRICE>
+      <PRICE_VAT>4301.55</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Waste rapid - 25 ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek na třídicí pásy a odpadní nádoby – eliminuje organický zápach, nečistoty a mastnotu.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Lze použít na čištění odpadních nádob či kontejnerů, ve kterých je nutné zcela eliminovat zápach. Vhodné na komunální i průmyslové sběrné nádoby. Často používaný v supermarketech, hotelech a ubytovnách.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Působí na jakýkoli druh organického odpadu a nečistot z průmyslových potravinářských výrob (maso, ryby, zelenina) v hotelech a restauračních zařízeních. Dosáhnete čistých a nezapáchajících odpadních nádob. Rozkládá biofilm.&lt;/p&gt;&lt;p&gt;Obsah balení: 15 sáčků. Čistící prostředek na třídící pásy a odpadní nádoby, odstraňující organický zápach, nečistoty a mastnotu. Použití roztoku: 1 sáček rozpustíme v 5 litrů vody a počkáme do jeho rozpuštění (5 minut).&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A26002.png</IMAGE>
+    </IMAGES>
+      <CODE>A26002</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>4325.00</PRICE>
+      <PRICE_VAT>5233.25</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Food rapid - 25 ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro zemědělsko-potravinářský sektor – odstraňuje biofilm, mastnotu a zápach bez nutnosti oplachu.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Navržen k řešení obtíží s nežádoucím zápachem a nečistotami v potravinářských i zemědělských provozech, například sýrárny, olejárny, rybárny, řeznictví a obchody s ovocem a zeleninou.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Rychlé a účinné odstranění biofilmu, mastnoty, organických zbytků a odpadu vznikajících při zpracování ryb, masa, krmiv a dalšího organického materiálu. Aplikovaný roztok není potřeba oplachovat.&lt;/p&gt;&lt;p&gt;Obsah balení: 25 sáčků. Čistící prostředek pro zemědělsko-potravinářský sektor, na organické nečistoty, usazeniny a mastnotu odstraňující biofilm a zápach. pH neutrální. Použití: 1 sáček Food Rapid vložte přímo do dávkovače a přidejte čistou vodou až do max. 8 l. Nádobu zavřete a počkejte, dokud se sáček nerozpustí (5 minut). Dávkovač natlakujte a aplikujte na zvolený povrch.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/A27002.png</IMAGE>
+    </IMAGES>
+      <CODE>A27002</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>6000.00</PRICE>
+      <PRICE_VAT>7260.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Hydromax - 12 ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro vířivky a malé bazény – odstraňuje organické nečistoty, mastnotu, vodní kámen a zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Určen k čištění vířivek a malých bazénů, odstraňuje zápach způsobený hromaděním organických látek. Pravidelným používáním lze zabránit usazování vodního kamene a zvýšit životnost. Vhodný pro hotely, wellness centra a rekreační zařízení.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Odstraňuje zápach a zabraňuje usazování vodního kamene. Zabraňuje tvorbě plísní a udržuje povrchy čisté a nepoškozené. Neobsahuje chlor ani agresivní látky.&lt;/p&gt;&lt;p&gt;Obsah balení 12 sáčků. Čistící prostředek pro vířivky a malé bazény odstraňující organické nečistoty, mastnotu, vodní kámen a nepříjemný zápach Použití: 1 sáček přípravku Hydromax vložte přímo do plné vířivky. Jako obvykle zapněte cirkulaci vody / čistící program na 5 minut. Po jeho ukončení počkejte 30 minut před dalším použití vířivky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/C24005.png</IMAGE>
+    </IMAGES>
+      <CODE>C24005</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>1540.00</PRICE>
+      <PRICE_VAT>1863.40</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>DC_ECO Floor Small - 50 ks bez parfemace</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro ruční mytí podlah – odstraňuje nečistoty, organické zbytky a mastnotu, pH neutrální.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Zvláště vhodný pro pravidelné čištění a odstraňování nepříjemných pachů z podlah v profesionálním, průmyslovém či zdravotnickém prostředí.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Díky exkluzivnímu složení umožňuje důkladné čištění a eliminuje zbytkový zápach organického původu z podlah. Zabraňuje mikrobiální kontaminaci (bakteriální a virové).&lt;/p&gt;&lt;p&gt;Obsah balení: 50 sáčků, Čistící prostředek bez parfemace pro ruční mytí podlahových ploch. Odstraňující nečistoty, organické zbytky a mastnotu, pH neutrální. Použití: 1 sáček přípravku DC_Eco Floor Small vložte přímo do nádoby o obsahu 10 litrů čisté vody. Počkejte, až se sáček rozpustí (5 minut) a roztok použijte k ručnímu vytření.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/DC006.png</IMAGE>
+    </IMAGES>
+      <CODE>DC006</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>1480.00</PRICE>
+      <PRICE_VAT>1790.80</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>DC_ECO Floor Tech - 125 ks bez parfemace</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro strojní mytí podlah – pro podlahové mycí stroje, odstraňuje nečistoty a zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Profesionální prostředek pro podlahové mycí stroje, zvláště vhodný pro pravidelné čištění a odstraňování nepříjemných pachů z podlah v profesionálním, průmyslovém či zdravotnickém prostředí.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Díky exkluzivnímu složení umožňuje důkladné čištění a eliminuje zbytkový zápach organického původu z podlah. Zabraňuje mikrobiální kontaminaci (bakteriální a virové).&lt;/p&gt;&lt;p&gt;Obsah balení 125 sáčků. Čistící prostředek bez parfemace pro strojní mytí podlahových ploch, odstraňující nečistoty, organické zbytky a mastnotu, pH neutrální. Použití: 1 sáček přípravku DC_Eco Floor Tech vložte přímo do nádoby profesionálního mycího stroje na každých 40–60 litrů čisté vody dle stupně znečištění a počkejte, až se sáček rozpustí (5 minut)&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/DC007.png</IMAGE>
+    </IMAGES>
+      <CODE>DC007</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>12300.00</PRICE>
+      <PRICE_VAT>14883.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>DC_Eco Floor Tech - 15 ks bez parfemace</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro strojní mytí podlah – pro podlahové mycí stroje, odstraňuje nečistoty a zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Profesionální prostředek pro podlahové mycí stroje, zvláště vhodný pro pravidelné čištění a odstraňování nepříjemných pachů z podlah v profesionálním, průmyslovém či zdravotnickém prostředí.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Díky exkluzivnímu složení umožňuje důkladné čištění a eliminuje zbytkový zápach organického původu z podlah. Zabraňuje mikrobiální kontaminaci (bakteriální a virové).&lt;/p&gt;&lt;p&gt;Obsah balení 15 sáčků, Čistící prostředek pro strojní mytí podlahových ploch, odstraňující nečistoty, organické zbytky a mastnotu, pH neutrální. Neobsahuje parfém. Použití: 1 sáček přípravku DC_Eco Floor Tech vložte přímo do nádoby profesionálního mycího stroje na každých 40–60 litrů čisté vody dle stupně znečištění a počkejte, až se sáček rozpustí (5 minut)&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/DC008.png</IMAGE>
+    </IMAGES>
+      <CODE>DC008</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>2000.00</PRICE>
+      <PRICE_VAT>2420.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Fabric + 30 ks</NAME>
+      <SHORT_DESCRIPTION>Aditivum do praček pro silně znečištěné oděvy a textilie – odstraňuje mastnotu, zápach a organické zbytky.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Navržen k čištění a odstranění zápachu ze silně znečištěných pracovních oděvů nebo jiných textilií, jako jsou prostěradla, přikrývky, pláště, mopy, hadry a třásně. Používaný především ve zdravotnických zařízeních.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Má výraznou čisticí funkci a perfektně odstraňuje mastnotu, zápach a organické zbytky. Efektivní i na starou zapranou špínu. Po jednom pracím cyklu jsou látky opět čisté.&lt;/p&gt;&lt;p&gt;Obsah balení: 30 sáčků. Aditivum do praček k odstranění organického zápachu z prádla, odstraňující nečistoty a vodní kámen z potrubí pračky, pH neutrální Použití: 1 sáček Fabric+ vložte na dno bubnu pračky. Pračku naplňte prádlem jako obvykle a spusťte prací cyklus s minimální teplotou praní 30 °C.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/L25006.png</IMAGE>
+    </IMAGES>
+      <CODE>L25006</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>2250.00</PRICE>
+      <PRICE_VAT>2722.50</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Cleaning K kit - 10 ks/l + aplikační lahev</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek na hygienická zařízení – odstraňuje vodní kámen, močové a minerální usazeniny i zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění všech hygienických zařízení, toalet a pisoárů, kde je třeba odstranit zápach, nečistoty a eliminovat vodní kámen. Lehce parfémovaný.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Ideální přípravek pro řešení problémů s vyčištěním a odstraněním vodního kamene, močových a minerálních usazenin a úplnou eliminaci nepříjemných pachů organické povahy. Efektivně odmašťuje povrchy a odstraňuje nečistoty.&lt;/p&gt;&lt;p&gt;Obsah balení: 10 sáčků + 1l aplikátor Čistící prostředek na nerezové, hliníkové a podobné povrchy, kachlíky, umyvadla, plasty a další povrchy. Odstraňuje organické nečistoty, mastnotu, vodní kámen, močové a minerální usazeniny včetně organického zápachu. Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/M23001.png</IMAGE>
+    </IMAGES>
+      <CODE>M23001</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>1100.00</PRICE>
+      <PRICE_VAT>1331.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Cleaning K - 30 ks/l</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek na hygienická zařízení – odstraňuje vodní kámen, močové a minerální usazeniny i zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění všech hygienických zařízení, toalet a pisoárů, kde je třeba odstranit zápach, nečistoty a eliminovat vodní kámen. Lehce parfémovaný.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Ideální přípravek pro řešení problémů s vyčištěním a odstraněním vodního kamene, močových a minerálních usazenin a úplnou eliminaci nepříjemných pachů organické povahy. Efektivně odmašťuje povrchy a odstraňuje nečistoty.&lt;/p&gt;&lt;p&gt;Obsah balení: 30 sáčků. Čistící prostředek na nerezové, hliníkové a podobné povrchy, kachlíky, umyvadla, plasty a další povrchy. Odstraňuje organické nečistoty, mastnotu, vodní kámen, močové a minerální usazeniny včetně organického zápachu. Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/M23002.png</IMAGE>
+    </IMAGES>
+      <CODE>M23002</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>3120.00</PRICE>
+      <PRICE_VAT>3775.20</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Cleaning K - 100 ks/l</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek na hygienická zařízení – odstraňuje vodní kámen, močové a minerální usazeniny i zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Je určen pro úklidové firmy, vhodný pro každodenní čištění všech hygienických zařízení, toalet a pisoárů, kde je třeba odstranit zápach, nečistoty a eliminovat vodní kámen. Lehce parfémovaný.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Ideální přípravek pro řešení problémů s vyčištěním a odstraněním vodního kamene, močových a minerálních usazenin a úplnou eliminaci nepříjemných pachů organické povahy. Efektivně odmašťuje povrchy a odstraňuje nečistoty.&lt;/p&gt;&lt;p&gt;Obsah balení: 100 sáčků Čistící prostředek na nerezové, hliníkové a podobné povrchy, kachlíky, umyvadla, plasty a další povrchy. Odstraňuje organické nečistoty, mastnotu, vodní kámen, močové a minerální usazeniny včetně organického zápachu. Použití: 1 sáček rozpustíme v 1000 ml vody (5 min). Na povrch nanášíme pomocí aplikátoru či vhodné houbičky.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/M23003.png</IMAGE>
+    </IMAGES>
+      <CODE>M23003</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>9700.00</PRICE>
+      <PRICE_VAT>11737.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>DC_Eco Floor Small - 50 ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro ruční mytí podlah – odstraňuje nečistoty, organické zbytky a mastnotu, pH neutrální.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Zvláště vhodný pro pravidelné čištění a odstraňování nepříjemných pachů z podlah v profesionálním, průmyslovém či zdravotnickém prostředí.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Díky exkluzivnímu složení umožňuje důkladné čištění a eliminuje zbytkový zápach organického původu z podlah. Zabraňuje mikrobiální kontaminaci (bakteriální a virové).&lt;/p&gt;&lt;p&gt;Obsah balení: 50 sáčků, Čistící prostředek s parfemací pro ruční mytí podlahových ploch. Odstraňující nečistoty, organické zbytky a mastnotu, pH neutrální. Použití: 1 sáček přípravku DC_Eco Floor Small vložte přímo do nádoby o obsahu 10 litrů čisté vody. Počkejte, až se sáček rozpustí (5 minut) a roztok použijte k ručnímu vytření.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/N25008.png</IMAGE>
+    </IMAGES>
+      <CODE>N25008</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>1500.00</PRICE>
+      <PRICE_VAT>1815.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>DC_Eco Floor Tech - 15 ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro strojní mytí podlah – pro podlahové mycí stroje, odstraňuje nečistoty a zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Profesionální prostředek pro podlahové mycí stroje, zvláště vhodný pro pravidelné čištění a odstraňování nepříjemných pachů z podlah v profesionálním, průmyslovém či zdravotnickém prostředí.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Díky exkluzivnímu složení umožňuje důkladné čištění a eliminuje zbytkový zápach organického původu z podlah. Zabraňuje mikrobiální kontaminaci (bakteriální a virové).&lt;/p&gt;&lt;p&gt;Obsah balení 15 sáčků, Čistící prostředek pro strojní mytí podlahových ploch, odstraňující nečistoty, organické zbytky a mastnotu, pH neutrální. Použití: 1 sáček přípravku DC_Eco Floor Tech vložte přímo do nádoby profesionálního mycího stroje na každých 40–60 litrů čisté vody dle stupně znečištění a počkejte, až se sáček rozpustí (5 minut)&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/N28003.png</IMAGE>
+    </IMAGES>
+      <CODE>N28003</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>2100.00</PRICE>
+      <PRICE_VAT>2541.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>DC_Eco Floor Tech - 125 ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro strojní mytí podlah – pro podlahové mycí stroje, odstraňuje nečistoty a zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Profesionální prostředek pro podlahové mycí stroje, zvláště vhodný pro pravidelné čištění a odstraňování nepříjemných pachů z podlah v profesionálním, průmyslovém či zdravotnickém prostředí.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Díky exkluzivnímu složení umožňuje důkladné čištění a eliminuje zbytkový zápach organického původu z podlah. Zabraňuje mikrobiální kontaminaci (bakteriální a virové).&lt;/p&gt;&lt;p&gt;Obsah balení 125 sáčků, Čistící prostředek s parfemací pro strojní mytí podlahových ploch, odstraňující nečistoty, organické zbytky a mastnotu, pH neutrální. Použití: 1 sáček přípravku DC_Eco Floor Tech vložte přímo do nádoby profesionálního mycího stroje na každých 40–60 litrů čisté vody dle stupně znečištění a počkejte, až se sáček rozpustí (5 minut)&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/N28004.png</IMAGE>
+    </IMAGES>
+      <CODE>N28004</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>12500.00</PRICE>
+      <PRICE_VAT>15125.00</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>AD 18 - 15ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro odpadní potrubí, kanály a lapoly – rozkládá tuky a odstraňuje organický zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Určený k okamžité eliminaci zápachu vznikajícího hromaděním organického materiálu v odpadním potrubí a šachtách, kam se běžné čisticí prostředky nedostanou. Vhodný na odtoky, odpadní kanály a lapoly v průmyslových zařízeních, hotelech a veřejných toaletách.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Rozkládá zbytky potravin, oleje, rostlinné a živočišné tuky. Usnadňuje aerobní proces a oxidaci nahromaděné organické hmoty. Dlouhodobě a stabilně odstraňuje nepříjemné pachy, aniž by jakkoli poškodil potrubí.&lt;/p&gt;&lt;p&gt;Obsah balení : 15 sáčků Čistící prostředek pro odpadní potrubí, odtokové kanály a lapoly odstraňující organické nečistoty, mastnotu a nepříjemný zápach. Použití: 1 sáček přípravku AD18 vložte přímo do dřezu/umyvadla/výlevky se zavřeným odtokem a přidejte čistou vodou, případně můžeme sáček nechat rozpustit v nádobě o obsahu 5 litrů čisté vody a následně vylít do problematického odpadu. Sáček se rozpustí do 5 minut&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+      <CODE>Q33001</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>1740.00</PRICE>
+      <PRICE_VAT>2105.40</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>AD 18 - 35ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek pro odpadní potrubí, kanály a lapoly – rozkládá tuky a odstraňuje organický zápach.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Určený k okamžité eliminaci zápachu vznikajícího hromaděním organického materiálu v odpadním potrubí a šachtách, kam se běžné čisticí prostředky nedostanou. Vhodný na odtoky, odpadní kanály a lapoly v průmyslových zařízeních, hotelech a veřejných toaletách.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Rozkládá zbytky potravin, oleje, rostlinné a živočišné tuky. Usnadňuje aerobní proces a oxidaci nahromaděné organické hmoty. Dlouhodobě a stabilně odstraňuje nepříjemné pachy, aniž by jakkoli poškodil potrubí.&lt;/p&gt;&lt;p&gt;Obsah balení : 35 sáčků Čistící prostředek pro odpadní potrubí, odtokové kanály a lapoly odstraňující organické nečistoty, mastnotu a nepříjemný zápach. Použití : 1 sáček přípravku AD18 vložte přímo do dřezu/umyvadla/výlevky se zavřeným odtokem a přidejte čistou vodou, případně můžeme sáček nechat rozpustit v nádobě o obsahu 5 litrů čisté vody a následně vylít do problematického odpadu. Sáček se rozpustí do 5 minut.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/Q33002.png</IMAGE>
+    </IMAGES>
+      <CODE>Q33002</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>3255.00</PRICE>
+      <PRICE_VAT>3938.55</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+      <NAME>Hygiene + 25 ks</NAME>
+      <SHORT_DESCRIPTION>Čisticí prostředek do praček a myček – odstraňuje vodní kámen a zápach, prodlužuje životnost stroje.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;K čemu je určený?&lt;/strong&gt; Určený k čištění, odstranění vodního kamene a zápachu v pračkách, myčkách a dalších zařízeních s vnitřní cirkulací. Využíván v hotelech, restauracích, jídelnách a průmyslových či veřejných prádelnách.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Co dokáže?&lt;/strong&gt; Reaguje se zapáchajícími látkami, neutralizuje je a inaktivuje bakteriální zátěž. Časté používání zabraňuje tvorbě vodního kamene a prodlužuje životnost stroje. Neobsahuje chlor, enzymy ani korozivní látky.&lt;/p&gt;&lt;p&gt;Obsah balení: 25 sáčků. Čistící prostředek do praček a myček, odstraňující organické nečistoty, vodní kámen a nepříjemný zápach. Použití : 1 sáček Hygiene+ vložte do bubnu pračky nebo vnitřku myčky. Jako obvykle spusťte prací nebo mycí cyklus na prázdno a po jeho skončení ponechte několik minut otevřená dvířka.&lt;/p&gt;</DESCRIPTION>
+      <MANUFACTURER>Maxidina</MANUFACTURER>
+    <CATEGORIES>
+      <CATEGORY>Čistící prostředky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://github.com/zbynekslosar/maxidina/S24004.png</IMAGE>
+    </IMAGES>
+      <CODE>S24004</CODE>
+      <VAT>21.00</VAT>
+      <PRICE>2725.00</PRICE>
+      <PRICE_VAT>3297.25</PRICE_VAT>
+      <CURRENCY>CZK</CURRENCY>
+      <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+</SHOP>
